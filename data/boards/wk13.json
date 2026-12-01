@@ -1,0 +1,252 @@
+[
+ {
+  "lg": "nfl",
+  "away": "KC",
+  "home": "LA",
+  "awayName": "Chiefs",
+  "homeName": "Rams",
+  "hsp": 2.5,
+  "start": "2026-12-04T01:15:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "ncaaf",
+  "away": "JVST",
+  "home": "LIB",
+  "awayName": "Jacksonville State",
+  "homeName": "Liberty",
+  "hsp": -12.5,
+  "start": "2026-12-04T23:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "ncaaf",
+  "away": "LT",
+  "home": "GASO",
+  "awayName": "Louisiana Tech",
+  "homeName": "Georgia Southern",
+  "hsp": -2.5,
+  "start": "2026-12-05T00:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "ncaaf",
+  "away": "SDSU",
+  "home": "BSU",
+  "awayName": "San Diego State",
+  "homeName": "Boise State",
+  "hsp": -16.5,
+  "start": "2026-12-05T01:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "ncaaf",
+  "away": "TTU",
+  "home": "UTAH",
+  "awayName": "Texas Tech",
+  "homeName": "Utah",
+  "hsp": -2.5,
+  "start": "2026-12-05T01:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "ncaaf",
+  "away": "NDSU",
+  "home": "UNM",
+  "awayName": "North Dakota State",
+  "homeName": "New Mexico",
+  "hsp": -6.5,
+  "start": "2026-12-05T02:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "ncaaf",
+  "away": "TOL",
+  "home": "BUFF",
+  "awayName": "Toledo",
+  "homeName": "Buffalo",
+  "hsp": 7.5,
+  "start": "2026-12-05T17:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "ncaaf",
+  "away": "WAKE",
+  "home": "MIA",
+  "awayName": "Wake Forest",
+  "homeName": "Miami (FL)",
+  "hsp": -3.5,
+  "start": "2026-12-05T17:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "ncaaf",
+  "away": "AAMU",
+  "home": "PV",
+  "awayName": "Alabama A&M",
+  "homeName": "Prairie View A&M",
+  "hsp": -1.5,
+  "start": "2026-12-05T19:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "ncaaf",
+  "away": "TEX",
+  "home": "UGA",
+  "awayName": "Texas",
+  "homeName": "Georgia",
+  "hsp": -9.5,
+  "start": "2026-12-05T21:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "ncaaf",
+  "away": "UNT",
+  "home": "UTSA",
+  "awayName": "North Texas",
+  "homeName": "UTSA",
+  "hsp": -7.5,
+  "start": "2026-12-06T01:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "ncaaf",
+  "away": "IND",
+  "home": "UCLA",
+  "awayName": "Indiana",
+  "homeName": "UCLA",
+  "hsp": 14.5,
+  "start": "2026-12-06T01:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "WAS",
+  "home": "TEN",
+  "awayName": "Commanders",
+  "homeName": "Titans",
+  "hsp": 5.5,
+  "start": "2026-12-06T18:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "CIN",
+  "home": "CLE",
+  "awayName": "Bengals",
+  "homeName": "Browns",
+  "hsp": 7.5,
+  "start": "2026-12-06T18:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "GB",
+  "home": "NO",
+  "awayName": "Packers",
+  "homeName": "Saints",
+  "hsp": 6.5,
+  "start": "2026-12-06T18:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "LAC",
+  "home": "TB",
+  "awayName": "Chargers",
+  "homeName": "Buccaneers",
+  "hsp": -6.5,
+  "start": "2026-12-06T18:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "DET",
+  "home": "ATL",
+  "awayName": "Lions",
+  "homeName": "Falcons",
+  "hsp": 4.5,
+  "start": "2026-12-06T18:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "SF",
+  "home": "NYG",
+  "awayName": "49ers",
+  "homeName": "Giants",
+  "hsp": 5.5,
+  "start": "2026-12-06T18:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "JAC",
+  "home": "CHI",
+  "awayName": "Jaguars",
+  "homeName": "Bears",
+  "hsp": -3.5,
+  "start": "2026-12-06T18:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "MIA",
+  "home": "DEN",
+  "awayName": "Dolphins",
+  "homeName": "Broncos",
+  "hsp": -15.5,
+  "start": "2026-12-06T21:05:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "PHI",
+  "home": "ARI",
+  "awayName": "Eagles",
+  "homeName": "Cardinals",
+  "hsp": 4.5,
+  "start": "2026-12-06T21:05:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "BUF",
+  "home": "NE",
+  "awayName": "Bills",
+  "homeName": "Patriots",
+  "hsp": 9.5,
+  "start": "2026-12-06T21:25:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "CAR",
+  "home": "MIN",
+  "awayName": "Panthers",
+  "homeName": "Vikings",
+  "hsp": -6.5,
+  "start": "2026-12-06T21:25:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "HOU",
+  "home": "PIT",
+  "awayName": "Texans",
+  "homeName": "Steelers",
+  "hsp": 2.5,
+  "start": "2026-12-07T01:20:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "DAL",
+  "home": "SEA",
+  "awayName": "Cowboys",
+  "homeName": "Seahawks",
+  "hsp": -6.5,
+  "start": "2026-12-08T01:15:00.000Z",
+  "neutral": false
+ }
+]
