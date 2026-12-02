@@ -15,7 +15,7 @@
   "home": "LIB",
   "awayName": "Jacksonville State",
   "homeName": "Liberty",
-  "hsp": -12.5,
+  "hsp": -13.5,
   "start": "2026-12-04T23:00:00.000Z",
   "neutral": false
  },
@@ -165,7 +165,7 @@
   "home": "ATL",
   "awayName": "Lions",
   "homeName": "Falcons",
-  "hsp": 4.5,
+  "hsp": 5.5,
   "start": "2026-12-06T18:00:00.000Z",
   "neutral": false
  },
