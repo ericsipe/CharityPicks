@@ -3,4 +3,5 @@ GET /collector.html
 GET /collector.html
 NOTE collector script running
 saved 52954 bytes
+GET /favicon.ico
 done
