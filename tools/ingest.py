@@ -1,6 +1,6 @@
 """tools/ingest.py — merge data/incoming.json (from the collector) into data/, commit, push.
 
-Run from anywhere:  python C:/Users/erics/CharityPicks/tools/ingest.py
+Run from anywhere:  python C:/Users/erics/Claude/Projects/Personal/CharityPicks/tools/ingest.py
 Exit code 0 = published (or nothing new); anything else = look at the message.
 """
 import json, pathlib, subprocess, sys, datetime, time
