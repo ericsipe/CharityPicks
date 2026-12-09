@@ -99,6 +99,13 @@
    "label": "Wk 14",
    "title": "NFL Week 14 / CFB Bowls Week 1 + Army v Navy",
    "dates": "Dec 7-14"
+  },
+  {
+   "file": "data/wk15.json",
+   "slate": "slate_01KZ49QZ2RYT9PGGKV7V3Y2M0W",
+   "label": "Wk 15",
+   "title": "NFL Week 15 / CFB Bowls Week 2",
+   "dates": "Dec 14-21"
   }
  ]
 }
