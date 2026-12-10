@@ -1,0 +1,172 @@
+[
+ {
+  "lg": "nfl",
+  "away": "MIN",
+  "home": "NE",
+  "awayName": "Vikings",
+  "homeName": "Patriots",
+  "hsp": 4.5,
+  "start": "2026-12-11T01:15:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "ncaaf",
+  "away": "PV",
+  "home": "SCST",
+  "awayName": "Prairie View A&M",
+  "homeName": "South Carolina State",
+  "hsp": -7.5,
+  "start": "2026-12-12T17:00:00.000Z",
+  "neutral": true
+ },
+ {
+  "lg": "ncaaf",
+  "away": "NAVY",
+  "home": "ARMY",
+  "awayName": "Navy",
+  "homeName": "Army",
+  "hsp": 2.5,
+  "start": "2026-12-12T20:00:00.000Z",
+  "neutral": true
+ },
+ {
+  "lg": "nfl",
+  "away": "ATL",
+  "home": "CLE",
+  "awayName": "Falcons",
+  "homeName": "Browns",
+  "hsp": -4.5,
+  "start": "2026-12-13T18:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "NO",
+  "home": "CAR",
+  "awayName": "Saints",
+  "homeName": "Panthers",
+  "hsp": -5.5,
+  "start": "2026-12-13T18:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "HOU",
+  "home": "WAS",
+  "awayName": "Texans",
+  "homeName": "Commanders",
+  "hsp": 2.5,
+  "start": "2026-12-13T18:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "KC",
+  "home": "CIN",
+  "awayName": "Chiefs",
+  "homeName": "Bengals",
+  "hsp": 2.5,
+  "start": "2026-12-13T18:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "CHI",
+  "home": "MIA",
+  "awayName": "Bears",
+  "homeName": "Dolphins",
+  "hsp": 17.5,
+  "start": "2026-12-13T18:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "IND",
+  "home": "PHI",
+  "awayName": "Colts",
+  "homeName": "Eagles",
+  "hsp": -2.5,
+  "start": "2026-12-13T18:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "TEN",
+  "home": "DET",
+  "awayName": "Titans",
+  "homeName": "Lions",
+  "hsp": -8.5,
+  "start": "2026-12-13T18:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "DEN",
+  "home": "NYJ",
+  "awayName": "Broncos",
+  "homeName": "Jets",
+  "hsp": 2.5,
+  "start": "2026-12-13T18:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "TB",
+  "home": "BAL",
+  "awayName": "Buccaneers",
+  "homeName": "Ravens",
+  "hsp": -2.5,
+  "start": "2026-12-13T18:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "LAC",
+  "home": "LV",
+  "awayName": "Chargers",
+  "homeName": "Raiders",
+  "hsp": -3.5,
+  "start": "2026-12-13T21:05:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "LA",
+  "home": "SF",
+  "awayName": "Rams",
+  "homeName": "49ers",
+  "hsp": -6.5,
+  "start": "2026-12-13T21:25:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "NYG",
+  "home": "SEA",
+  "awayName": "Giants",
+  "homeName": "Seahawks",
+  "hsp": -7.5,
+  "start": "2026-12-13T21:25:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "BUF",
+  "home": "GB",
+  "awayName": "Bills",
+  "homeName": "Packers",
+  "hsp": 2.5,
+  "start": "2026-12-14T01:20:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "PIT",
+  "home": "JAC",
+  "awayName": "Steelers",
+  "homeName": "Jaguars",
+  "hsp": -6.5,
+  "start": "2026-12-15T01:15:00.000Z",
+  "neutral": false
+ }
+]
