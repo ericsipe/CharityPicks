@@ -1,0 +1,404 @@
+[
+ {
+  "game": "LAC@LV",
+  "lg": "nfl",
+  "start": "2026-12-13T21:05:00.000Z",
+  "poolHome": -3.5,
+  "pHome": 0.420589519974116,
+  "pick": "LAC +3.5",
+  "onFav": false,
+  "p": 0.579410480025884,
+  "kalshi": {
+   "p_fav": 0.425,
+   "fair": -2.8,
+   "depth": 375462.93999999994,
+   "width": 0.0272
+  },
+  "poly": {
+   "p_fav": 0.415,
+   "fair": -2.7,
+   "depth": 499997.5441,
+   "width": 0.06290322580645162
+  },
+  "dk": null,
+  "cards": 0.172
+ },
+ {
+  "game": "CHI@MIA",
+  "lg": "nfl",
+  "start": "2026-12-13T18:00:00.000Z",
+  "poolHome": 17.5,
+  "pHome": 0.5719811268222944,
+  "pick": "MIA +17.5",
+  "onFav": false,
+  "p": 0.5719811268222944,
+  "kalshi": {
+   "p_fav": 0.435,
+   "fair": 15.5,
+   "depth": 48725.37,
+   "width": 0.029583333333333326
+  },
+  "poly": {
+   "p_fav": 0.425,
+   "fair": 15.5,
+   "depth": 351514.35131000006,
+   "width": 0.042434782608695654
+  },
+  "dk": null,
+  "cards": 0.172
+ },
+ {
+  "game": "ATL@CLE",
+  "lg": "nfl",
+  "start": "2026-12-13T18:00:00.000Z",
+  "poolHome": -4.5,
+  "pHome": 0.43085536311151623,
+  "pick": "ATL +4.5",
+  "onFav": false,
+  "p": 0.5691446368884838,
+  "kalshi": {
+   "p_fav": 0.435,
+   "fair": -3.2,
+   "depth": 515520.10000000003,
+   "width": 0.038
+  },
+  "poly": {
+   "p_fav": 0.425,
+   "fair": -3.1,
+   "depth": 778524.68868,
+   "width": 0.0743225806451613
+  },
+  "dk": null,
+  "cards": 0.172
+ },
+ {
+  "game": "HOU@WAS",
+  "lg": "nfl",
+  "start": "2026-12-13T18:00:00.000Z",
+  "poolHome": 2.5,
+  "pHome": 0.44499999999999995,
+  "pick": "HOU -2.5",
+  "onFav": true,
+  "p": 0.555,
+  "kalshi": {
+   "p_fav": 0.555,
+   "fair": 3.0,
+   "depth": 67135.79000000001,
+   "width": 0.0264
+  },
+  "poly": {
+   "p_fav": 0.555,
+   "fair": 3.0,
+   "depth": 451514.46169999975,
+   "width": 0.08147058823529411
+  },
+  "dk": null,
+  "cards": 0.254
+ },
+ {
+  "game": "TEN@DET",
+  "lg": "nfl",
+  "start": "2026-12-13T18:00:00.000Z",
+  "poolHome": -8.5,
+  "pHome": 0.5420348183889512,
+  "pick": "DET -8.5",
+  "onFav": true,
+  "p": 0.5420348183889512,
+  "kalshi": {
+   "p_fav": 0.5349999999999999,
+   "fair": -9.6,
+   "depth": 57114.99,
+   "width": 0.03359999999999999
+  },
+  "poly": {
+   "p_fav": 0.545,
+   "fair": -10.0,
+   "depth": 562934.4641999999,
+   "width": 0.05425925925925926
+  },
+  "dk": null,
+  "cards": 0.254
+ },
+ {
+  "game": "LA@SF",
+  "lg": "nfl",
+  "start": "2026-12-13T21:25:00.000Z",
+  "poolHome": -6.5,
+  "pHome": 0.46499999999999997,
+  "pick": "LA +6.5",
+  "onFav": false,
+  "p": 0.535,
+  "kalshi": null,
+  "poly": {
+   "p_fav": 0.46499999999999997,
+   "fair": -5.9,
+   "depth": 420577.1162,
+   "width": 0.04806896551724137
+  },
+  "dk": null,
+  "cards": 0.095
+ },
+ {
+  "game": "KC@CIN",
+  "lg": "nfl",
+  "start": "2026-12-13T18:00:00.000Z",
+  "poolHome": 2.5,
+  "pHome": 0.4750000000000001,
+  "pick": "KC -2.5",
+  "onFav": true,
+  "p": 0.5249999999999999,
+  "kalshi": {
+   "p_fav": 0.525,
+   "fair": 2.8,
+   "depth": 49404.8,
+   "width": 0.0275
+  },
+  "poly": {
+   "p_fav": 0.525,
+   "fair": 2.8,
+   "depth": 411520.4471,
+   "width": 0.07818181818181819
+  },
+  "dk": null,
+  "cards": 0.24
+ },
+ {
+  "game": "DEN@NYJ",
+  "lg": "nfl",
+  "start": "2026-12-13T18:00:00.000Z",
+  "poolHome": 2.5,
+  "pHome": 0.47878424915414186,
+  "pick": "DEN -2.5",
+  "onFav": true,
+  "p": 0.5212157508458581,
+  "kalshi": {
+   "p_fav": 0.525,
+   "fair": 2.8,
+   "depth": 375571.38,
+   "width": 0.0252
+  },
+  "poly": {
+   "p_fav": 0.515,
+   "fair": 2.7,
+   "depth": 385568.2656,
+   "width": 0.07515151515151515
+  },
+  "dk": null,
+  "cards": 0.24
+ },
+ {
+  "game": "PIT@JAC",
+  "lg": "nfl",
+  "start": "2026-12-15T01:15:00.000Z",
+  "poolHome": -6.5,
+  "pHome": 0.515,
+  "pick": "JAC -6.5",
+  "onFav": true,
+  "p": 0.515,
+  "kalshi": {
+   "p_fav": 0.515,
+   "fair": -6.7,
+   "depth": 39522.249999999985,
+   "width": 0.031851851851851846
+  },
+  "poly": {
+   "p_fav": 0.515,
+   "fair": -6.7,
+   "depth": 348744.8725,
+   "width": 0.04937931034482758
+  },
+  "dk": null,
+  "cards": 0.24
+ },
+ {
+  "game": "NAVY@ARMY",
+  "lg": "ncaaf",
+  "start": "2026-12-12T20:00:00.000Z",
+  "poolHome": 2.5,
+  "pHome": 0.4880714703075367,
+  "pick": "NAVY -2.5",
+  "onFav": true,
+  "p": 0.5119285296924633,
+  "kalshi": {
+   "p_fav": 0.515,
+   "fair": 2.7,
+   "depth": 15935.019999999999,
+   "width": 0.020769230769230766
+  },
+  "poly": {
+   "p_fav": 0.51,
+   "fair": 2.6,
+   "depth": 300620.27220000006,
+   "width": 0.143
+  },
+  "dk": 2.5,
+  "cards": 0.152
+ },
+ {
+  "game": "BUF@GB",
+  "lg": "nfl",
+  "start": "2026-12-14T01:20:00.000Z",
+  "poolHome": 2.5,
+  "pHome": 0.48865307997558516,
+  "pick": "BUF -2.5",
+  "onFav": true,
+  "p": 0.5113469200244148,
+  "kalshi": {
+   "p_fav": 0.515,
+   "fair": 2.7,
+   "depth": 26060.27,
+   "width": 0.039599999999999996
+  },
+  "poly": {
+   "p_fav": 0.51,
+   "fair": 2.6,
+   "depth": 532491.3412999999,
+   "width": 0.09470588235294118
+  },
+  "dk": null,
+  "cards": 0.24
+ },
+ {
+  "game": "NYG@SEA",
+  "lg": "nfl",
+  "start": "2026-12-13T21:25:00.000Z",
+  "poolHome": -7.5,
+  "pHome": 0.49259376100536906,
+  "pick": "NYG +7.5",
+  "onFav": false,
+  "p": 0.507406238994631,
+  "kalshi": {
+   "p_fav": 0.495,
+   "fair": -7.5,
+   "depth": 390939.8299999999,
+   "width": 0.029230769230769227
+  },
+  "poly": {
+   "p_fav": 0.49,
+   "fair": -7.4,
+   "depth": 646572.03098,
+   "width": 0.04658620689655173
+  },
+  "dk": null,
+  "cards": 0.073
+ },
+ {
+  "game": "IND@PHI",
+  "lg": "nfl",
+  "start": "2026-12-13T18:00:00.000Z",
+  "poolHome": -2.5,
+  "pHome": 0.505,
+  "pick": "PHI -2.5",
+  "onFav": true,
+  "p": 0.505,
+  "kalshi": {
+   "p_fav": 0.505,
+   "fair": -2.5,
+   "depth": 41033.5,
+   "width": 0.030800000000000004
+  },
+  "poly": {
+   "p_fav": 0.505,
+   "fair": -2.5,
+   "depth": 433014.98939999996,
+   "width": 0.07727272727272727
+  },
+  "dk": null,
+  "cards": 0.24
+ },
+ {
+  "game": "TB@BAL",
+  "lg": "nfl",
+  "start": "2026-12-13T18:00:00.000Z",
+  "poolHome": -2.5,
+  "pHome": 0.505,
+  "pick": "BAL -2.5",
+  "onFav": true,
+  "p": 0.505,
+  "kalshi": {
+   "p_fav": 0.505,
+   "fair": -2.5,
+   "depth": 19005.81,
+   "width": 0.027916666666666663
+  },
+  "poly": {
+   "p_fav": 0.505,
+   "fair": -2.5,
+   "depth": 663218.3414999999,
+   "width": 0.08575757575757575
+  },
+  "dk": null,
+  "cards": 0.24
+ },
+ {
+  "game": "NO@CAR",
+  "lg": "nfl",
+  "start": "2026-12-13T18:00:00.000Z",
+  "poolHome": -5.5,
+  "pHome": 0.501140279619355,
+  "pick": "CAR -5.5",
+  "onFav": true,
+  "p": 0.501140279619355,
+  "kalshi": {
+   "p_fav": 0.505,
+   "fair": -5.6,
+   "depth": 26779.129999999997,
+   "width": 0.03259259259259259
+  },
+  "poly": {
+   "p_fav": 0.5,
+   "fair": -5.5,
+   "depth": 473168.37587,
+   "width": 0.052566666666666664
+  },
+  "dk": null,
+  "cards": 0.24
+ },
+ {
+  "game": "MIN@NE",
+  "lg": "nfl",
+  "start": "2026-12-11T01:15:00.000Z",
+  "poolHome": 4.5,
+  "pHome": 0.49967921154089445,
+  "pick": "MIN -4.5",
+  "onFav": true,
+  "p": 0.5003207884591055,
+  "kalshi": {
+   "p_fav": 0.505,
+   "fair": 4.7,
+   "depth": 415094.95999999996,
+   "width": 0.011111111111111113
+  },
+  "poly": {
+   "p_fav": 0.495,
+   "fair": 4.4,
+   "depth": 1207434.8299900005,
+   "width": 0.026266666666666664
+  },
+  "dk": null,
+  "cards": 0.24
+ },
+ {
+  "game": "PV@SCST",
+  "lg": "ncaaf",
+  "start": "2026-12-12T17:00:00.000Z",
+  "poolHome": -7.5,
+  "pHome": null,
+  "pick": null,
+  "onFav": false,
+  "p": null,
+  "kalshi": {
+   "p_fav": null,
+   "fair": null,
+   "depth": 84.15,
+   "width": 0.11
+  },
+  "poly": {
+   "p_fav": null,
+   "fair": null,
+   "depth": 0.0,
+   "width": null
+  },
+  "dk": null
+ }
+]

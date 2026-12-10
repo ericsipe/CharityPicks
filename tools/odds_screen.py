@@ -18,12 +18,19 @@ and ask; linear between strikes when the pool number is not listed). DraftKings
 Pinnacle has no public API (its site feed needs a key scraped from their JavaScript,
 which this tool will not use); a licensed odds feed is the clean route to it.
 
+CARDS COLUMN (12/10/26)
+"Cards" is a guess at the share of the pool's cards that will have the picked side, from
+tools/popularity.py (how the pool has picked all season, by league, favorite/underdog and
+cover %). The weekly pot splits among every 5-0 card, so between two picks with about the
+same cover %, the lower Cards number is worth more. Rough guide only. Blank if
+data/popularity_model.json has not been built (python tools/popularity.py).
+
 OUTPUT
 Per game, the side the markets like at the pool number, its cover probability from
 each source and a liquidity-weighted blend, each source's fair line (where its ladder
 crosses 50%), and DK's line. Edge = blend - 50%.
 """
-import argparse, datetime, difflib, gzip, json, re, sys, urllib.request
+import argparse, datetime, difflib, gzip, json, os, re, sys, urllib.request
 
 UA = {"User-Agent": "CharityPicks odds screen (personal use)", "Accept-Encoding": "gzip"}
 
@@ -250,6 +257,7 @@ def main():
     sys.stdout.reconfigure(encoding="utf-8")
     board = json.load(open(a.board, encoding="utf-8"))
     now = datetime.datetime.now(datetime.timezone.utc)
+    full_board = board                                  # the crowd picks from the whole week's board
     board = [g for g in board if datetime.datetime.fromisoformat(g["start"].replace("Z", "+00:00")) > now]
     days = sorted({central(datetime.datetime.fromisoformat(g["start"].replace("Z", "+00:00"))).strftime("%Y%m%d")
                    for g in board})
@@ -284,8 +292,29 @@ def main():
         on_fav = pf is not None and pf >= 0.5
         pick = None if pf is None else f"{g[fav]} {-s:+g}" if on_fav else f"{g[dog]} {s:+g}"
         rows.append({"game": f"{g['away']}@{g['home']}", "lg": g["lg"], "start": g["start"], "poolHome": L,
+                     "pHome": None if pf is None else pf if fav == "home" else 1 - pf,
                      "pick": pick, "onFav": on_fav, "p": None if pf is None else pf if on_fav else 1 - pf,
                      "kalshi": src.get("kalshi"), "poly": src.get("poly"), "dk": dk[0] if dk else None})
+
+    # expected share of the pool's cards on each pick (see CARDS COLUMN above)
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import popularity
+        model = json.load(open(popularity.MODEL, encoding="utf-8"))
+        by_game = {r["game"]: r for r in rows}
+        sides, owner = [], []
+        for g in full_board:
+            r = by_game.get(f"{g['away']}@{g['home']}")
+            ph = r["pHome"] if r else None              # started games: cover unknown here
+            for home in (True, False):
+                sides.append((g["lg"], g["hsp"] if home else -g["hsp"],
+                              None if ph is None else ph if home else 1 - ph))
+                owner.append((r, home))
+        for (r, home), sh in zip(owner, popularity.shares(model, sides)):
+            if r and r["pick"] and home == ((r["poolHome"] < 0) == r["onFav"]):
+                r["cards"] = round(sh, 3)
+    except Exception as e:                              # never block the screen
+        print(f"(no Cards column: {e})", file=sys.stderr)
 
     def side_p(r, name):
         v = r.get(name)
@@ -303,12 +332,13 @@ def main():
     print(f"Odds screen {central(now).strftime('%a %m/%d %I:%M %p')} Central"
           " — cover % is AT THE POOL NUMBER; fair lines are home spreads")
     print(f"{'Game':12} {'Pool(H)':>7} {'Pick':12} {'Cover%':>6} {'Kalshi':>7} {'Poly':>7} "
-          f"{'K fair':>6} {'P fair':>6} {'DK':>6}  K$OI/P$liq")
+          f"{'K fair':>6} {'P fair':>6} {'DK':>6} {'Cards':>5}  K$OI/P$liq")
     for r in rows:
         k, p = r["kalshi"] or {}, r["poly"] or {}
         print(f"{r['game']:12} {r['poolHome']:+7g} {r['pick'] or '—':12} "
               f"{(r['p']*100 if r['p'] else 0):5.1f}% {side_p(r,'kalshi'):>7} {side_p(r,'poly'):>7} "
-              f"{fl(k.get('fair')):>6} {fl(p.get('fair')):>6} {fl(r['dk']):>6}  "
+              f"{fl(k.get('fair')):>6} {fl(p.get('fair')):>6} {fl(r['dk']):>6} "
+              f"{(str(round(r['cards']*100)) + '%') if r.get('cards') is not None else '—':>5}  "
               f"{int(k.get('depth') or 0)//1000}k/{int(p.get('depth') or 0)//1000}k")
     if a.json:
         json.dump(rows, open(a.json, "w", encoding="utf-8"), indent=1)

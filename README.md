@@ -28,6 +28,8 @@ never publish The Daddies' card early by any other route.
 - `data/index.json` + `data/wkN.json` — one file per week, written by `collect.js`.
 - `tools/collect.js` — runs inside a signed-in Splash tab (Eric's Chrome via Claude in Chrome, or the Claude app's built-in browser), collects this week and next, and hands the result to `tools/receiver.py` on this PC. It takes Splash's token from the app's own `accessToken` cookie, falling back to capturing a Bearer header.
 - `tools/receiver.py` — tiny local page + server that receives the hand-off and writes `data/incoming.json`.
+- `tools/odds_screen.py` — the pick screen: cover % at the pool number from Kalshi + Polymarket, plus a "Cards" column (a guess at the share of the pool's cards on that side; lower is better between two picks of equal cover %, because the weekly pot splits).
+- `tools/popularity.py` — builds `data/popularity_model.json` for the Cards column from every locked week (`--test` shows how close it comes). Re-run it after a week locks to fold that week in.
 - `tools/ingest.py` — merges `data/incoming.json` into `data/`, commits and pushes (GitHub Pages republishes in about a minute).
 
 ## Automatic refresh
