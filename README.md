@@ -14,7 +14,6 @@ Tracking pages for the "2026 Pick 5 For Charity" pool on Splash Sports.
   Entry dropdown (default The Daddies). 40,000 simulated weeks in the browser, refreshed every 30 s
   from ESPN. Week 17: 10 picks, the week's best score takes the pot, ties split.
   Test replay: `tracker.html?wk=11&asof=2026-11-22T15:30:00Z`.
-- `scorecard.html`: the Week 11 one-off that the tracker grew out of (kept for reference).
 
 So "build the sites for this week" = run the collector (`collect.js` + `ingest.py`). The tracker
 switches to the new week by itself as soon as that week's data has picks.
