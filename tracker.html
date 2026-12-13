@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <title>Pick 5 Week Tracker</title>
 <style>
 :root { --bg:#f5f6f9; --card:#fff; --fg:#162033; --mut:#5d6880; --line:#dde1ea;
@@ -10,12 +12,19 @@
 @media (prefers-color-scheme: dark) { :root { --bg:#10141d; --card:#1a2030; --fg:#e8ecf5; --mut:#9aa5bd; --line:#2c3447;
   --g:#5fd08d; --gbg:#173a28; --y:#f1c453; --ybg:#40330f; --r:#ff8a7a; --rbg:#46201c; --n:#9aa5bd; --nbg:#262d3d; color-scheme:dark } }
 * { box-sizing:border-box }
-body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.4 Inter,system-ui,Segoe UI,sans-serif; padding:16px; }
-main { max-width:900px; margin:0 auto; display:grid; gap:16px }
-nav a { color:var(--mut); margin-right:14px; text-decoration:none; font-weight:600 } nav a[aria-current] { color:var(--fg) }
+body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.4 Inter,system-ui,Segoe UI,sans-serif; padding:16px 16px 64px; }
+main { max-width:1120px; margin:0 auto; display:grid; gap:16px }
+/* page header: same as style.css on Friends and Everyone */
+.top { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px 16px; padding:10px 0 0 }
+.top h1 { font-size:20px; font-weight:700; letter-spacing:-0.01em; margin:0 }
+.top .sub { color:var(--mut); font-size:13px; margin-top:2px }
+.tabs { display:inline-flex; background:var(--nbg); border-radius:999px; padding:4px; gap:4px }
+.tabs a { text-decoration:none; color:var(--fg); font-weight:600; font-size:14px; padding:8px 18px; border-radius:999px }
+.tabs a[aria-current="page"] { background:#1f3a5f; color:#fff; box-shadow:0 1px 2px rgba(0,0,0,.15) }
+@media (max-width:720px) { .top h1 { font-size:18px } .tabs a { padding:7px 14px } }
 h1 { font-size:20px; margin:0 } h2 { font-size:13px; text-transform:uppercase; letter-spacing:.06em; color:var(--mut); margin:0 0 8px }
 .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px; min-width:0 }
-.top { display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between }
+.head { display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between }
 select, button { font:inherit; color:var(--fg); background:var(--card); border:1px solid var(--line); border-radius:8px; padding:6px 10px; max-width:100% }
 button { cursor:pointer }
 .tiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px }
@@ -44,10 +53,20 @@ tr.me td { font-weight:700; background:var(--ybg) }
 </head>
 <body>
 <main>
-  <nav><a href="index.html">Friends</a><a href="everyone.html">Everyone</a><a href="tracker.html" aria-current="page">Tracker</a></nav>
+  <header class="top">
+    <div>
+      <h1>2026 Pick 5 For Charity</h1>
+      <div class="sub"><span id="stamp">Loading…</span> · <button id="refresh" type="button">Refresh</button></div>
+    </div>
+    <nav class="tabs" aria-label="pages">
+      <a href="index.html">Friends</a>
+      <a href="everyone.html">Everyone</a>
+      <a href="tracker.html" aria-current="page">Tracker</a>
+    </nav>
+  </header>
   <div class="card">
-    <div class="top">
-      <div><h1 id="title">Pick 5 week tracker</h1><div class="mut" id="stamp">Loading…</div></div>
+    <div class="head">
+      <div id="title" style="font-size:16px;font-weight:700">Week tracker</div>
       <div><label class="mut" for="who">Tracking </label><select id="who"></select></div>
     </div>
   </div>
@@ -327,6 +346,7 @@ async function tick() { try { await loadEspn(); } catch {} render(); }
 (async () => {
   try { await loadData(); } catch (e) { $("stamp").textContent = "Could not load the pool data: " + e.message; return; }
   await tick();
+  $("refresh").onclick = async () => { try { await loadData(); } catch {} tick(); };
   if (!ASOF) { setInterval(tick, 30000); setInterval(async () => { try { await loadData(); } catch {} }, 300000); }
 })();
 </script>
