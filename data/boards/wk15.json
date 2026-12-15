@@ -35,7 +35,7 @@
   "home": "LAC",
   "awayName": "49ers",
   "homeName": "Chargers",
-  "hsp": 11.5,
+  "hsp": 10.5,
   "start": "2026-12-18T01:15:00.000Z",
   "neutral": false
  },
@@ -105,7 +105,7 @@
   "home": "MIA",
   "awayName": "Texas Tech",
   "homeName": "Miami (FL)",
-  "hsp": -7.5,
+  "hsp": -6.5,
   "start": "2026-12-20T00:30:00.000Z",
   "neutral": false
  },
@@ -185,7 +185,7 @@
   "home": "HOU",
   "awayName": "Jaguars",
   "homeName": "Texans",
-  "hsp": -1.5,
+  "hsp": -3.5,
   "start": "2026-12-20T18:00:00.000Z",
   "neutral": false
  },
