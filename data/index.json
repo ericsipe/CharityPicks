@@ -106,6 +106,13 @@
    "label": "Wk 15",
    "title": "NFL Week 15 / CFB Bowls Week 2",
    "dates": "Dec 14-21"
+  },
+  {
+   "file": "data/wk16.json",
+   "slate": "slate_01KZ49QZ2S16SJZGS8B5G87FH8",
+   "label": "Wk 16",
+   "title": "NFL Week 16 / CFB Bowls Week 3",
+   "dates": "Dec 21-28"
   }
  ]
 }
