@@ -1,9 +1,7 @@
 listening
 GET /collector.html
+listening
 GET /collector.html
 NOTE collector script running
-GET /favicon.ico
-GET /collector.html
-NOTE collector script running
-saved 53179 bytes
+saved 53847 bytes
 done
