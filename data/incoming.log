@@ -19,3 +19,8 @@ GET /collector.html
 NOTE collector script running
 saved 54967 bytes
 done
+listening
+GET /collector.html
+NOTE collector script running
+saved 55023 bytes
+done
