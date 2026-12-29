@@ -1,0 +1,332 @@
+[
+ {
+  "lg": "ncaaf",
+  "away": "ECU",
+  "home": "SCAR",
+  "awayName": "East Carolina",
+  "homeName": "South Carolina",
+  "hsp": -14.5,
+  "start": "2026-12-29T19:00:00.000Z",
+  "neutral": true
+ },
+ {
+  "lg": "ncaaf",
+  "away": "OKST",
+  "home": "CLEM",
+  "awayName": "Oklahoma State",
+  "homeName": "Clemson",
+  "hsp": -3.5,
+  "start": "2026-12-29T22:30:00.000Z",
+  "neutral": true
+ },
+ {
+  "lg": "ncaaf",
+  "away": "HOU",
+  "home": "ORE",
+  "awayName": "Houston",
+  "homeName": "Oregon",
+  "hsp": -4.5,
+  "start": "2026-12-30T02:00:00.000Z",
+  "neutral": true
+ },
+ {
+  "lg": "ncaaf",
+  "away": "LOU",
+  "home": "AUB",
+  "awayName": "Louisville",
+  "homeName": "Auburn",
+  "hsp": -13.5,
+  "start": "2026-12-30T16:30:00.000Z",
+  "neutral": true
+ },
+ {
+  "lg": "ncaaf",
+  "away": "PSU",
+  "home": "UK",
+  "awayName": "Penn State",
+  "homeName": "Kentucky",
+  "hsp": -5.5,
+  "start": "2026-12-30T20:00:00.000Z",
+  "neutral": true
+ },
+ {
+  "lg": "ncaaf",
+  "away": "MIA",
+  "home": "UTAH",
+  "awayName": "Miami (FL)",
+  "homeName": "Utah",
+  "hsp": 1.5,
+  "start": "2026-12-31T00:30:00.000Z",
+  "neutral": true
+ },
+ {
+  "lg": "ncaaf",
+  "away": "FLA",
+  "home": "NEB",
+  "awayName": "Florida",
+  "homeName": "Nebraska",
+  "hsp": 2.5,
+  "start": "2026-12-31T17:00:00.000Z",
+  "neutral": true
+ },
+ {
+  "lg": "ncaaf",
+  "away": "SMU",
+  "home": "UCLA",
+  "awayName": "SMU",
+  "homeName": "UCLA",
+  "hsp": -7.5,
+  "start": "2026-12-31T19:00:00.000Z",
+  "neutral": true
+ },
+ {
+  "lg": "ncaaf",
+  "away": "USC",
+  "home": "MISS",
+  "awayName": "USC",
+  "homeName": "Ole Miss",
+  "hsp": -3.5,
+  "start": "2026-12-31T20:45:00.000Z",
+  "neutral": true
+ },
+ {
+  "lg": "ncaaf",
+  "away": "BAY",
+  "home": "MIZZ",
+  "awayName": "Baylor",
+  "homeName": "Missouri",
+  "hsp": -2.5,
+  "start": "2027-01-01T00:30:00.000Z",
+  "neutral": true
+ },
+ {
+  "lg": "nfl",
+  "away": "BAL",
+  "home": "CIN",
+  "awayName": "Ravens",
+  "homeName": "Bengals",
+  "hsp": -8.5,
+  "start": "2027-01-01T01:15:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "ncaaf",
+  "away": "IOWA",
+  "home": "ND",
+  "awayName": "Iowa",
+  "homeName": "Notre Dame",
+  "hsp": -10.5,
+  "start": "2027-01-01T17:00:00.000Z",
+  "neutral": true
+ },
+ {
+  "lg": "ncaaf",
+  "away": "BYU",
+  "home": "UGA",
+  "awayName": "BYU",
+  "homeName": "Georgia",
+  "hsp": -17.5,
+  "start": "2027-01-01T21:00:00.000Z",
+  "neutral": true
+ },
+ {
+  "lg": "ncaaf",
+  "away": "TEX",
+  "home": "WAKE",
+  "awayName": "Texas",
+  "homeName": "Wake Forest",
+  "hsp": 3.5,
+  "start": "2027-01-02T01:00:00.000Z",
+  "neutral": true
+ },
+ {
+  "lg": "ncaaf",
+  "away": "OKLA",
+  "home": "WIS",
+  "awayName": "Oklahoma",
+  "homeName": "Wisconsin",
+  "hsp": 2.5,
+  "start": "2027-01-02T17:00:00.000Z",
+  "neutral": true
+ },
+ {
+  "lg": "ncaaf",
+  "away": "MEM",
+  "home": "LT",
+  "awayName": "Memphis",
+  "homeName": "Louisiana Tech",
+  "hsp": 10.5,
+  "start": "2027-01-02T20:30:00.000Z",
+  "neutral": true
+ },
+ {
+  "lg": "ncaaf",
+  "away": "OHIO",
+  "home": "NDSU",
+  "awayName": "Ohio",
+  "homeName": "North Dakota State",
+  "hsp": -9.5,
+  "start": "2027-01-02T21:30:00.000Z",
+  "neutral": true
+ },
+ {
+  "lg": "nfl",
+  "away": "WAS",
+  "home": "JAC",
+  "awayName": "Commanders",
+  "homeName": "Jaguars",
+  "hsp": -6.5,
+  "start": "2027-01-02T21:30:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "ncaaf",
+  "away": "ISU",
+  "home": "LSU",
+  "awayName": "Iowa State",
+  "homeName": "LSU",
+  "hsp": -6.5,
+  "start": "2027-01-03T00:30:00.000Z",
+  "neutral": true
+ },
+ {
+  "lg": "nfl",
+  "away": "KC",
+  "home": "LAC",
+  "awayName": "Chiefs",
+  "homeName": "Chargers",
+  "hsp": 6.5,
+  "start": "2027-01-03T01:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "LA",
+  "home": "TB",
+  "awayName": "Rams",
+  "homeName": "Buccaneers",
+  "hsp": 3.5,
+  "start": "2027-01-03T18:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "PIT",
+  "home": "TEN",
+  "awayName": "Steelers",
+  "homeName": "Titans",
+  "hsp": 1.5,
+  "start": "2027-01-03T18:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "SEA",
+  "home": "CAR",
+  "awayName": "Seahawks",
+  "homeName": "Panthers",
+  "hsp": 3.5,
+  "start": "2027-01-03T18:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "IND",
+  "home": "CLE",
+  "awayName": "Colts",
+  "homeName": "Browns",
+  "hsp": -4.5,
+  "start": "2027-01-03T18:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "MIN",
+  "home": "NYJ",
+  "awayName": "Vikings",
+  "homeName": "Jets",
+  "hsp": 4.5,
+  "start": "2027-01-03T18:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "NO",
+  "home": "ATL",
+  "awayName": "Saints",
+  "homeName": "Falcons",
+  "hsp": 2.5,
+  "start": "2027-01-03T18:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "BUF",
+  "home": "MIA",
+  "awayName": "Bills",
+  "homeName": "Dolphins",
+  "hsp": 16.5,
+  "start": "2027-01-03T18:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "NYG",
+  "home": "DAL",
+  "awayName": "Giants",
+  "homeName": "Cowboys",
+  "hsp": -3.5,
+  "start": "2027-01-03T18:00:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "LV",
+  "home": "ARI",
+  "awayName": "Raiders",
+  "homeName": "Cardinals",
+  "hsp": 5.5,
+  "start": "2027-01-03T21:05:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "PHI",
+  "home": "SF",
+  "awayName": "Eagles",
+  "homeName": "49ers",
+  "hsp": -17.5,
+  "start": "2027-01-03T21:25:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "DET",
+  "home": "CHI",
+  "awayName": "Lions",
+  "homeName": "Bears",
+  "hsp": -4.5,
+  "start": "2027-01-03T21:25:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "DEN",
+  "home": "NE",
+  "awayName": "Broncos",
+  "homeName": "Patriots",
+  "hsp": 3.5,
+  "start": "2027-01-04T01:20:00.000Z",
+  "neutral": false
+ },
+ {
+  "lg": "nfl",
+  "away": "HOU",
+  "home": "GB",
+  "awayName": "Texans",
+  "homeName": "Packers",
+  "hsp": -3.5,
+  "start": "2027-01-05T01:15:00.000Z",
+  "neutral": false
+ }
+]
