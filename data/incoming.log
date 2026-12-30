@@ -11,3 +11,9 @@ NOTE collector script running
 saved 58414 bytes
 GET /favicon.ico
 done
+listening
+GET /collector.html
+NOTE collector script running
+GET /favicon.ico
+saved 58959 bytes
+done
