@@ -2,23 +2,6 @@ listening
 GET /collector.html
 GET /collector.html
 NOTE collector script running
-saved 62207 bytes
 GET /favicon.ico
-done
-listening
-GET /collector.html
-NOTE collector script running
-saved 65863 bytes
-done
-listening
-GET /collector.html
-NOTE collector script running
-GET /favicon.ico
-saved 67909 bytes
-done
-listening
-GET /collector.html
-NOTE collector script running
-GET /favicon.ico
-saved 69666 bytes
+saved 71256 bytes
 done
