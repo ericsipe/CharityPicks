@@ -104,6 +104,7 @@ function dateRange(text, today) {
   if (!m) return null;
   let y = today.getFullYear();
   if (MON[m[1]] === 0 && today.getMonth() === 11) y += 1;          // a January week seen in December
+  if (MON[m[1]] >= 7 && today.getMonth() <= 1) y -= 1;             // an Aug-Dec week seen in Jan/Feb (1/1/27: "Dec 28-Jan 4" was read as Dec 2027)
   const a = new Date(y, MON[m[1]], +m[2]);
   let b = new Date(y, MON[m[3] || m[1]], +m[4]);
   if (b < a) b = new Date(y + 1, MON[m[3] || m[1]], +m[4]);        // range crosses New Year
